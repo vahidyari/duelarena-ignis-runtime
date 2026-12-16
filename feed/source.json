@@ -1,8 +1,8 @@
 {
-  "version": "2026.12.15.0946-e7f3e9b-87253b3-4eb7152",
-  "release_tag": "ignis-2026.12.15.0946-e7f3e9b-87253b3-4eb7152",
-  "published_at": "2026-12-15T09:49:08+00:00",
+  "version": "2026.12.16.1652-e7f3e9b-9b20eee-bfbb635",
+  "release_tag": "ignis-2026.12.16.1652-e7f3e9b-9b20eee-bfbb635",
+  "published_at": "2026-12-16T16:55:40+00:00",
   "core": "e7f3e9b461c09c1aca63a291883bb33ac21d6f58",
-  "cardscripts": "87253b31f964d3c4096ce2c1092df9589b781e0b",
-  "babelcdb": "4eb7152866260086db000741c5de3ed38d0a08d6"
+  "cardscripts": "9b20eeed2380adace71e19c728b4cbe97fb09d97",
+  "babelcdb": "bfbb635d6e2136f2726d7136a6f804a32ca4a518"
 }
