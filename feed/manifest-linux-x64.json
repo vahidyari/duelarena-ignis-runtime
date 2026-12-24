@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "version": "2026.12.23.1321-e7f3e9b-3a7e05f-3682b0c",
+  "version": "2026.12.24.2235-e7f3e9b-4ca96db-be40314",
   "platforms": [
     "linux-x64"
   ],
   "components": {
     "core_commit": "e7f3e9b461c09c1aca63a291883bb33ac21d6f58",
-    "cardscripts_commit": "3a7e05ff5dee3d1ffec088834a2d5bd16acd1408",
-    "babelcdb_commit": "3682b0c3b5278a5097b85776b0afa3ae27cc1234"
+    "cardscripts_commit": "4ca96db3e1fbbb7e2aca873e1f7c37e4911bb54a",
+    "babelcdb_commit": "be403146f508e901c5bca3f51a0c3821e94dcbe5"
   },
   "bundle": {
-    "url": "https://github.com/vahidyari/duelarena-ignis-runtime/releases/download/ignis-2026.12.23.1321-e7f3e9b-3a7e05f-3682b0c/duelarena-ignis-linux-x64-2026.12.23.1321-e7f3e9b-3a7e05f-3682b0c.zip",
-    "sha256": "32031cfcf5b9d7ad66b39ba009f5f1b309a2db70ec3cd064dd372585a80169b0",
-    "size": 34670688
+    "url": "https://github.com/vahidyari/duelarena-ignis-runtime/releases/download/ignis-2026.12.24.2235-e7f3e9b-4ca96db-be40314/duelarena-ignis-linux-x64-2026.12.24.2235-e7f3e9b-4ca96db-be40314.zip",
+    "sha256": "a9a78e1b7249a75cd87f9da163914d4cc1f12e6a4795ab234bde4d7396a96d42",
+    "size": 34671682
   }
 }
